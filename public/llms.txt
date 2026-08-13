@@ -1,0 +1,22 @@
+# Big Walk Base
+
+Canonical site: https://bigwalkbase.space
+Purpose: Independent, source-backed Big Walk puzzle, multiplayer and platform guide.
+
+Primary sections:
+- https://bigwalkbase.space/puzzles/
+- https://bigwalkbase.space/multiplayer/
+- https://bigwalkbase.space/platforms/
+
+Evidence policy:
+- Official developer, publisher and platform sources are preferred.
+- Editorial walkthroughs are identified as editorial.
+- Community evidence is visibly labeled and uncertainty is preserved.
+- Every guide carries a reviewed date and evidence status.
+
+Trust:
+- https://bigwalkbase.space/about/
+- https://bigwalkbase.space/privacy/
+- https://bigwalkbase.space/terms/
+
+Sitemap: https://bigwalkbase.space/sitemap.xml

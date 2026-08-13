@@ -1,0 +1,37 @@
+{
+  "siteName": "Big Walk Base",
+  "siteMark": "BW",
+  "siteUrl": "https://bigwalkbase.space",
+  "gameName": "Big Walk",
+  "locale": "en",
+  "publisher": "Panic",
+  "platform": "Windows, macOS, PlayStation 5, Nintendo Switch 2",
+  "updatedAt": "2026-08-13",
+  "updatedAtLabel": "August 13, 2026",
+  "indexingEnabled": true,
+  "defaultTitle": "Big Walk Guides, Puzzles and Map | Big Walk Base",
+  "defaultDescription": "Source-backed Big Walk puzzle solutions, map help, multiplayer answers and platform guides, checked against official and established sources.",
+  "tagline": "Independent, source-backed field guide",
+  "footerDescription": "Practical Big Walk answers with sources, review dates and clearly labeled unknowns.",
+  "legalNotice": "Big Walk Base is an independent fan resource and is not affiliated with House House or Panic. Big Walk and related marks belong to their respective owners.",
+  "officialSiteUrl": "https://bigwalk.game/",
+  "officialSiteLabel": "Visit the official Big Walk site",
+  "navigation": [
+    { "label": "Puzzles", "href": "/puzzles/" },
+    { "label": "Multiplayer", "href": "/multiplayer/" },
+    { "label": "Platforms", "href": "/platforms/" }
+  ],
+  "featuredPaths": [
+    "/guides/map/",
+    "/puzzles/4166-1899/",
+    "/guides/backpack/",
+    "/guides/trophies/"
+  ],
+  "hero": {
+    "title": "Find the next clue without losing the whole walk.",
+    "primaryActionLabel": "Browse puzzle guides",
+    "primaryActionHref": "/puzzles/",
+    "secondaryActionLabel": "Open the map guide",
+    "secondaryActionHref": "/guides/map/"
+  }
+}

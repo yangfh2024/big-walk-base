@@ -1,0 +1,598 @@
+[
+  {
+    "path": "/",
+    "keyword": "big walk",
+    "title": "Big Walk Guides, Puzzles and Multiplayer Help",
+    "description": "Find source-backed Big Walk puzzle solutions, map help, multiplayer answers and platform availability with clear evidence labels and review dates.",
+    "section": "Home",
+    "pageType": "Homepage",
+    "status": "Official facts are separated from editorial walkthroughs and community evidence.",
+    "reviewedAt": "2026-08-13",
+    "evidenceStatus": "verified",
+    "answer": "Big Walk is House House's online cooperative adventure for 2–12 players, released August 4, 2026 on Steam, PlayStation 5 and Nintendo Switch 2. Use this independent guide to find a puzzle, understand multiplayer, or check a platform before buying.",
+    "facts": [
+      { "label": "Released", "value": "August 4, 2026" },
+      { "label": "Players", "value": "2–12 online" },
+      { "label": "Crossplay", "value": "Supported" }
+    ],
+    "sections": [
+      { "heading": "What is Big Walk?", "paragraphs": ["Big Walk is a cooperative walking-and-talking adventure developed by House House and published by Panic. Players explore an open island, communicate with proximity voice or text chat, and solve challenges together."], "bullets": ["Open-world cooperative exploration", "Puzzles built around communication", "Host-based sessions with shared crossplay"] },
+      { "heading": "Where should you start?", "paragraphs": ["Open Puzzles when a landmark or number has stopped your group, Multiplayer when you need to organize a session, and Platforms when you need current device or store information. Every guide states whether its evidence is official, editorial, or community-tested."] }
+    ],
+    "faqs": [
+      { "question": "When did Big Walk release?", "answer": "Big Walk released on August 4, 2026, according to the official Big Walk site and Panic FAQ." },
+      { "question": "Is Big Walk Base an official site?", "answer": "No. Big Walk Base is an independent fan guide and is not affiliated with House House or Panic." }
+    ],
+    "sources": [
+      { "title": "Official Big Walk site", "url": "https://bigwalk.game/", "tier": 1, "kind": "official" },
+      { "title": "Panic Games Big Walk FAQ", "url": "https://games.panic.com/bigwalk/faq/", "tier": 1, "kind": "official" }
+    ],
+    "relatedPaths": ["/puzzles/", "/multiplayer/", "/platforms/"]
+  },
+  {
+    "path": "/puzzles/",
+    "keyword": "big walk puzzles",
+    "title": "Big Walk Puzzles: Spoiler-Light Guide Hub",
+    "description": "Choose a Big Walk puzzle guide by landmark or clue, beginning with spoiler-light hints before opening the complete solution and route details.",
+    "section": "Puzzles",
+    "pageType": "Puzzle navigation hub",
+    "status": "Official game design is verified; individual solutions may use labeled editorial or community evidence.",
+    "reviewedAt": "2026-08-13",
+    "evidenceStatus": "verified",
+    "answer": "Big Walk scatters cooperative puzzles across its open island and uses their reward objects to unlock deeper routes. Start with the clue you can see—such as 4166/1899, the train, or purple pieces—and read the hints in order before revealing the full solution.",
+    "facts": [
+      { "label": "Format", "value": "Cooperative island puzzles" },
+      { "label": "Guide style", "value": "Hints before solutions" },
+      { "label": "Evidence", "value": "Clearly tiered" }
+    ],
+    "sections": [
+      { "heading": "Which puzzle are you solving?", "paragraphs": ["The coordinate puzzle is the best-documented early mystery. The train and purple-piece guides cover later progression, but their exact routes currently depend more heavily on launch-week community testing."], "bullets": ["4166 and 1899 coordinate puzzle", "Train and blue-tower progression", "Purple pieces and late-game use"] },
+      { "heading": "How do these guides avoid unnecessary spoilers?", "paragraphs": ["Each solution starts with the prerequisite or direction of travel, then gives increasingly explicit help. Stop as soon as your group has enough information to resume solving together."] }
+    ],
+    "faqs": [
+      { "question": "Can one player solve Big Walk puzzles alone?", "answer": "No meaningful campaign progress is designed for solo play; many puzzles require simultaneous cooperative actions." },
+      { "question": "Are all puzzle names official?", "answer": "No. Players and guide writers often describe puzzles by color, landmark, object, or clue because the game does not name every puzzle." }
+    ],
+    "sources": [
+      { "title": "Official Big Walk overview", "url": "https://bigwalk.game/", "tier": 1, "kind": "official" },
+      { "title": "PC Gamer on Big Walk's cooperative puzzles", "url": "https://www.pcgamer.com/games/puzzle/communication-is-the-biggest-puzzle-piece-in-chill-co-op-game-big-walk-so-dont-take-any-shortcuts-by-using-discord/", "tier": 2, "kind": "editorial" }
+    ],
+    "relatedPaths": ["/puzzles/4166-1899/", "/puzzles/train/", "/puzzles/purple-pieces/"]
+  },
+  {
+    "path": "/multiplayer/",
+    "keyword": "big walk crossplay",
+    "title": "Big Walk Crossplay and Multiplayer Guide",
+    "description": "Learn how Big Walk crossplay, join codes, hosted saves, player-count choices, voice chat and the lack of public matchmaking work.",
+    "section": "Multiplayer",
+    "pageType": "Multiplayer navigation hub",
+    "status": "Core session rules are confirmed by the official Panic FAQ.",
+    "reviewedAt": "2026-08-13",
+    "evidenceStatus": "verified",
+    "answer": "Big Walk supports crossplay for 2–12 online players. There is no public matchmaking: a host starts a saved world and friends join through their platform friends list or a temporary join code. The host owns the save and must be present to continue it.",
+    "facts": [
+      { "label": "Players", "value": "2–12" },
+      { "label": "Crossplay", "value": "Yes" },
+      { "label": "Matchmaking", "value": "No public queue" }
+    ],
+    "sections": [
+      { "heading": "How does a Big Walk session work?", "paragraphs": ["The host chooses a 2-player, 3-player, or 4+ version of the world when starting. Panic says this choice should be treated as the minimum group size expected for that session, not the maximum number allowed."], "bullets": ["The host owns the save", "A new join code is generated when the host starts", "Other players disconnect when the host ends the session"] },
+      { "heading": "How do friends communicate?", "paragraphs": ["Big Walk includes proximity voice chat and text chat, so a microphone is not required. Voices fade with distance and react to walls, corridors, and walkie-talkies as part of the game design."] }
+    ],
+    "faqs": [
+      { "question": "Does Big Walk have crossplay?", "answer": "Yes. The official FAQ says friends can play together across the supported platforms." },
+      { "question": "Does Big Walk have matchmaking?", "answer": "No. The official FAQ says there is no online matchmaking; you need friends or a join code shared outside the game." }
+    ],
+    "sources": [
+      { "title": "Panic Games Big Walk FAQ", "url": "https://games.panic.com/bigwalk/faq/", "tier": 1, "kind": "official" }
+    ],
+    "relatedPaths": ["/multiplayer/how-many-players/", "/multiplayer/solo/", "/multiplayer/online-fix/"]
+  },
+  {
+    "path": "/platforms/steam/",
+    "keyword": "big walk steam",
+    "title": "Big Walk on Steam: PC, Mac and Requirements",
+    "description": "Check Big Walk Steam availability for Windows and macOS, current system requirements, online features and the official store before buying.",
+    "section": "Platforms",
+    "pageType": "Platform guide",
+    "status": "Availability and requirements come from the current official Steam listing.",
+    "reviewedAt": "2026-08-13",
+    "evidenceStatus": "verified",
+    "answer": "Big Walk is available on Steam for Windows and macOS. The Steam listing includes online co-op and cross-platform multiplayer; check its regional storefront for the current price and re-check system requirements before purchase because store details can change.",
+    "facts": [
+      { "label": "Store", "value": "Steam" },
+      { "label": "Desktop OS", "value": "Windows and macOS" },
+      { "label": "Network", "value": "Online co-op" }
+    ],
+    "sections": [
+      { "heading": "What are the Windows requirements?", "paragraphs": ["Steam currently lists Windows 10, an Intel i7-7700K or Ryzen 5 1600X, 12 GB RAM, and a GTX 750 Ti, Radeon R7 370, or Intel Arc A380 as the minimum. The recommended listing uses Windows 11, 16 GB RAM, and stronger CPU/GPU targets."], "bullets": ["Minimum memory: 12 GB RAM", "Recommended memory: 16 GB RAM", "Use the live Steam page as the final compatibility check"] },
+      { "heading": "What are the Mac requirements?", "paragraphs": ["Steam currently lists macOS 15, Apple M1 or newer, and 16 GB RAM as the minimum, with Apple M3 or newer recommended. Intel Mac support is not listed."] }
+    ],
+    "faqs": [
+      { "question": "Is Big Walk on PC?", "answer": "Yes. The official Steam page provides the Windows version and its current system requirements." },
+      { "question": "Is Big Walk available on Mac?", "answer": "Yes. Steam lists a macOS version with Apple silicon requirements beginning at M1." }
+    ],
+    "sources": [
+      { "title": "Big Walk on Steam", "url": "https://store.steampowered.com/app/1478500/Big_Walk/", "tier": 1, "kind": "official" }
+    ],
+    "relatedPaths": ["/platforms/", "/platforms/price/", "/platforms/key/"]
+  },
+  {
+    "path": "/platforms/price/",
+    "keyword": "big walk price",
+    "title": "Big Walk Price: Check the Official Stores",
+    "description": "Find the safest way to check the current Big Walk price by platform and region without relying on stale conversions or grey-market listings.",
+    "section": "Platforms",
+    "pageType": "Purchase guide",
+    "status": "Prices and subscription offers are regional and time-sensitive; this page does not invent a universal price.",
+    "reviewedAt": "2026-08-13",
+    "evidenceStatus": "verified",
+    "answer": "Big Walk's current price depends on your platform, storefront region, taxes, and any active subscription offer. Use Steam, PlayStation Store, or Nintendo eShop while signed into the correct region; do not treat a converted third-party price as a guaranteed checkout total.",
+    "facts": [
+      { "label": "Pricing", "value": "Regional" },
+      { "label": "Official stores", "value": "Steam, PS Store, eShop" },
+      { "label": "Best check", "value": "Live checkout region" }
+    ],
+    "sections": [
+      { "heading": "Where should you check the price?", "paragraphs": ["PC and Mac buyers should use the Steam listing. PS5 buyers should check PlayStation Store and any current PlayStation Plus entitlement. Switch 2 buyers should use the Nintendo eShop for their account country."], "bullets": ["Confirm the platform and edition", "Confirm the seller and product type", "Check tax and subscription terms before payment"] },
+      { "heading": "Why is there no single number here?", "paragraphs": ["A copied price becomes misleading when currencies, taxes, launch offers, or subscription access change. Big Walk Base therefore links to official stores and records the review date instead of presenting one number as globally valid."] }
+    ],
+    "faqs": [
+      { "question": "Is the Big Walk price the same everywhere?", "answer": "No. Store pricing, taxes, currency and offers can vary by region and platform." },
+      { "question": "Was Big Walk included with PlayStation Plus?", "answer": "PlayStation announced Big Walk for PS5 as a Monthly Game at launch; verify the current entitlement in your regional PlayStation Store because subscription catalogs change." }
+    ],
+    "sources": [
+      { "title": "Big Walk on Steam", "url": "https://store.steampowered.com/app/1478500/Big_Walk/", "tier": 1, "kind": "official" },
+      { "title": "PlayStation Blog Big Walk hands-on", "url": "https://blog.playstation.com/2026/03/09/big-walk-hands-on-report-cooperative-chaos-exploring-a-puzzle-filled-open-world/", "tier": 1, "kind": "official" },
+      { "title": "Big Walk on Nintendo Switch 2", "url": "https://www.nintendo.com/pt-br/store/products/big-walk-switch-2/", "tier": 1, "kind": "official" }
+    ],
+    "relatedPaths": ["/platforms/steam/", "/platforms/ps5/", "/platforms/switch-2/"]
+  },
+  {
+    "path": "/multiplayer/how-many-players/",
+    "keyword": "big walk how many players",
+    "title": "How Many Players Can Play Big Walk?",
+    "description": "Big Walk supports 2–12 online players; learn how the host's 2-player, 3-player and 4+ world choice changes group planning.",
+    "section": "Multiplayer",
+    "pageType": "Player-count guide",
+    "status": "Player limits and world-size behavior are confirmed by the official FAQ.",
+    "reviewedAt": "2026-08-13",
+    "evidenceStatus": "verified",
+    "answer": "Big Walk supports a minimum of 2 and a maximum of 12 online players. When the host starts, they select a world tuned for 2, 3, or 4+ players; Panic recommends treating that choice as the minimum group expected, not a cap on who can join.",
+    "facts": [
+      { "label": "Minimum", "value": "2 players" },
+      { "label": "Maximum", "value": "12 players" },
+      { "label": "World choices", "value": "2, 3, or 4+" }
+    ],
+    "sections": [
+      { "heading": "Which world size should the host choose?", "paragraphs": ["Choose the lower group size if people may leave early. The world adapts some challenges around the selected number, so choosing 4+ for a group that frequently drops to two can make progress less practical."] },
+      { "heading": "Can more people join later?", "paragraphs": ["Yes, up to the 12-player maximum. The official FAQ describes the selected size as a minimum participation expectation rather than the session maximum."] }
+    ],
+    "faqs": [
+      { "question": "Can two people play Big Walk?", "answer": "Yes. Two is the official minimum, and the host can choose a 2-player version of the world." },
+      { "question": "Can 12 people play Big Walk together?", "answer": "Yes. Twelve is the official maximum for one online session." }
+    ],
+    "sources": [
+      { "title": "Panic Games Big Walk FAQ", "url": "https://games.panic.com/bigwalk/faq/", "tier": 1, "kind": "official" }
+    ],
+    "relatedPaths": ["/multiplayer/", "/multiplayer/solo/", "/multiplayer/split-screen/"]
+  },
+  {
+    "path": "/platforms/",
+    "keyword": "big walk platforms",
+    "title": "Big Walk Platforms: PC, Mac, PS5 and Switch 2",
+    "description": "Check the officially supported Big Walk platforms, crossplay availability and the current status of Xbox, PS4 and other devices.",
+    "section": "Platforms",
+    "pageType": "Platform navigation hub",
+    "status": "Supported-platform claims are based on the official site and Panic FAQ.",
+    "reviewedAt": "2026-08-13",
+    "evidenceStatus": "verified",
+    "answer": "Big Walk is officially available on Windows and macOS through Steam, PlayStation 5, and Nintendo Switch 2. Crossplay connects supported platforms. Xbox, PS4, the original Switch, and other platforms are not on the current official availability list.",
+    "facts": [
+      { "label": "Computer", "value": "Windows and macOS" },
+      { "label": "Consoles", "value": "PS5 and Switch 2" },
+      { "label": "Crossplay", "value": "Yes" }
+    ],
+    "sections": [
+      { "heading": "Where can you play Big Walk?", "paragraphs": ["Steam distributes the Windows and macOS versions. Console versions are listed for PlayStation 5 and Nintendo Switch 2. All supported versions can play with friends on other supported platforms."], "bullets": ["Windows via Steam", "macOS via Steam", "PlayStation 5", "Nintendo Switch 2"] },
+      { "heading": "What about unlisted platforms?", "paragraphs": ["An unlisted platform should be treated as unannounced, not impossible forever. Check the official site after major announcements rather than relying on old search snippets or store-key listings."] }
+    ],
+    "faqs": [
+      { "question": "Is Big Walk on PC?", "answer": "Yes. Big Walk is available for Windows through Steam." },
+      { "question": "Is Big Walk on the original Nintendo Switch?", "answer": "The official platform list specifies Nintendo Switch 2, not the original Nintendo Switch." }
+    ],
+    "sources": [
+      { "title": "Official Big Walk site", "url": "https://bigwalk.game/", "tier": 1, "kind": "official" },
+      { "title": "Panic Games Big Walk FAQ", "url": "https://games.panic.com/bigwalk/faq/", "tier": 1, "kind": "official" }
+    ],
+    "relatedPaths": ["/platforms/steam/", "/platforms/ps5/", "/platforms/switch-2/"]
+  },
+  {
+    "path": "/platforms/ps5/",
+    "keyword": "big walk ps5",
+    "title": "Big Walk on PS5: Availability and Online Play",
+    "description": "Check Big Walk PS5 availability, crossplay, player count and the time-sensitive PlayStation Plus status before downloading or buying.",
+    "section": "Platforms",
+    "pageType": "Platform guide",
+    "status": "PS5 availability is official; subscription access must be re-checked in the live PlayStation Store.",
+    "reviewedAt": "2026-08-13",
+    "evidenceStatus": "verified",
+    "answer": "Big Walk is available on PlayStation 5 and supports online crossplay with other supported platforms. PlayStation announced it as a Monthly Game for launch, but subscription availability changes, so confirm the current PS Plus entitlement in your regional store.",
+    "facts": [
+      { "label": "Console", "value": "PlayStation 5" },
+      { "label": "Online group", "value": "2–12 players" },
+      { "label": "Crossplay", "value": "Supported" }
+    ],
+    "sections": [
+      { "heading": "Is Big Walk available on PS5?", "paragraphs": ["Yes. Both the official Big Walk site and PlayStation's own coverage list a PlayStation 5 release. The official multiplayer rules apply: host-based saves, join codes or platform friends, and no public matchmaking."] },
+      { "heading": "Do you need PlayStation Plus?", "paragraphs": ["Online-console access and monthly-game entitlements are account- and region-dependent. Check the live product page and your subscription status before relying on a launch-period offer."] }
+    ],
+    "faqs": [
+      { "question": "Does Big Walk PS5 have crossplay?", "answer": "Yes. Panic's official FAQ confirms crossplay across supported platforms." },
+      { "question": "Is Big Walk a permanent PS Plus game?", "answer": "Do not assume so. Monthly-game claim windows and continued access depend on PlayStation's current subscription terms." }
+    ],
+    "sources": [
+      { "title": "Official Big Walk site", "url": "https://bigwalk.game/", "tier": 1, "kind": "official" },
+      { "title": "PlayStation Blog Big Walk hands-on", "url": "https://blog.playstation.com/2026/03/09/big-walk-hands-on-report-cooperative-chaos-exploring-a-puzzle-filled-open-world/", "tier": 1, "kind": "official" }
+    ],
+    "relatedPaths": ["/platforms/", "/platforms/price/", "/multiplayer/"]
+  },
+  {
+    "path": "/platforms/switch-2/",
+    "keyword": "big walk switch 2",
+    "title": "Big Walk on Nintendo Switch 2",
+    "description": "Check Big Walk Nintendo Switch 2 availability, online player count, crossplay, internet requirements and regional store details.",
+    "section": "Platforms",
+    "pageType": "Platform guide",
+    "status": "Console and network details come from official Nintendo and Panic listings.",
+    "reviewedAt": "2026-08-13",
+    "evidenceStatus": "verified",
+    "answer": "Big Walk is available digitally for Nintendo Switch 2. Nintendo lists 2–12 online players, crossplay, internet connectivity, online play and cloud-save features; subscription and download details can differ by storefront region, so check your local eShop.",
+    "facts": [
+      { "label": "Console", "value": "Nintendo Switch 2" },
+      { "label": "Online players", "value": "2–12" },
+      { "label": "Crossplay", "value": "Supported" }
+    ],
+    "sections": [
+      { "heading": "What does the Switch 2 version support?", "paragraphs": ["Nintendo's product listing describes an online cooperative adventure with cross-platform play. It lists TV, tabletop and handheld modes, while the actual cooperative session is online."], "bullets": ["Stable internet connection", "Nintendo account and applicable online service", "One online player identity per participant"] },
+      { "heading": "Is it on the original Switch?", "paragraphs": ["No original Nintendo Switch version appears on the current official platform list. The listed Nintendo version is specifically for Nintendo Switch 2."] }
+    ],
+    "faqs": [
+      { "question": "How many players can play Big Walk on Switch 2?", "answer": "Nintendo lists 2–12 online players, matching Panic's official FAQ." },
+      { "question": "Does Switch 2 play with PC and PS5?", "answer": "Yes. The official listings state that crossplay is supported across the available platforms." }
+    ],
+    "sources": [
+      { "title": "Big Walk on Nintendo Switch 2", "url": "https://www.nintendo.com/pt-br/store/products/big-walk-switch-2/", "tier": 1, "kind": "official" },
+      { "title": "Panic Games Big Walk FAQ", "url": "https://games.panic.com/bigwalk/faq/", "tier": 1, "kind": "official" }
+    ],
+    "relatedPaths": ["/platforms/", "/platforms/price/", "/multiplayer/"]
+  },
+  {
+    "path": "/platforms/xbox/",
+    "keyword": "big walk xbox",
+    "title": "Is Big Walk on Xbox? Current Platform Status",
+    "description": "Check whether Big Walk has an Xbox version and distinguish the current official platform list from rumors or unverified store listings.",
+    "section": "Platforms",
+    "pageType": "Availability answer",
+    "status": "This is a dated availability check, not a prediction about future ports.",
+    "reviewedAt": "2026-08-13",
+    "evidenceStatus": "verified",
+    "answer": "Big Walk is not currently listed or announced for Xbox. The official site and Panic FAQ list Windows and macOS through Steam, PlayStation 5, and Nintendo Switch 2. That confirms current availability but does not prove an Xbox port can never happen.",
+    "facts": [
+      { "label": "Xbox status", "value": "Not currently announced" },
+      { "label": "Official consoles", "value": "PS5 and Switch 2" },
+      { "label": "Reviewed", "value": "August 13, 2026" }
+    ],
+    "sections": [
+      { "heading": "What does the official platform list say?", "paragraphs": ["The developer and publisher materials name Steam for Windows/macOS, PlayStation 5 and Nintendo Switch 2. Xbox does not appear in that list as of this review date."] },
+      { "heading": "Could an Xbox version arrive later?", "paragraphs": ["No reliable source reviewed here announces one. Future platform decisions belong to House House and Panic, so treat social posts, retailer placeholders and key-shop pages as unconfirmed unless the official site changes."] }
+    ],
+    "faqs": [
+      { "question": "Can I buy Big Walk for Xbox now?", "answer": "No official Xbox release is currently listed. Avoid product pages that do not clearly identify a supported platform and official seller." },
+      { "question": "Does crossplay mean Xbox is supported?", "answer": "No. Crossplay connects the platforms on which the game is actually available; it does not add an unannounced Xbox version." }
+    ],
+    "sources": [
+      { "title": "Official Big Walk site", "url": "https://bigwalk.game/", "tier": 1, "kind": "official" },
+      { "title": "Panic Games Big Walk FAQ", "url": "https://games.panic.com/bigwalk/faq/", "tier": 1, "kind": "official" }
+    ],
+    "relatedPaths": ["/platforms/", "/platforms/ps5/", "/platforms/switch-2/"]
+  },
+  {
+    "path": "/multiplayer/solo/",
+    "keyword": "big walk solo",
+    "title": "Can You Play Big Walk Solo?",
+    "description": "Learn what happens when you enter Big Walk alone, why meaningful progress requires at least two players and whether random matchmaking exists.",
+    "section": "Multiplayer",
+    "pageType": "Solo-play answer",
+    "status": "Solo limitations and matchmaking behavior are confirmed by the official FAQ.",
+    "reviewedAt": "2026-08-13",
+    "evidenceStatus": "verified",
+    "answer": "Big Walk is not a single-player game. Panic says one person can walk around alone but will not get very far; meaningful progression is designed for at least two players. There is also no random matchmaking, so you need a friend or a join code.",
+    "facts": [
+      { "label": "Solo campaign", "value": "No" },
+      { "label": "Minimum group", "value": "2 players" },
+      { "label": "Random matchmaking", "value": "No" }
+    ],
+    "sections": [
+      { "heading": "What can you do alone?", "paragraphs": ["You may be able to enter and walk around, but the official FAQ warns that you cannot get far. Puzzles and progression depend on separate players communicating and acting at the same time."] },
+      { "heading": "How can a solo buyer find a group?", "paragraphs": ["The game itself does not provide a public matchmaking queue. Arrange a group outside the game, then join through platform friends or a host's temporary join code. Do not post a long-lived code as if it were permanent because a new one is generated each session."] }
+    ],
+    "faqs": [
+      { "question": "Can Big Walk be completed alone?", "answer": "No. The official minimum is two players, and cooperative challenges prevent meaningful solo progression." },
+      { "question": "Can Big Walk match me with random players?", "answer": "No. Panic explicitly says Big Walk has no online matchmaking." }
+    ],
+    "sources": [
+      { "title": "Panic Games Big Walk FAQ", "url": "https://games.panic.com/bigwalk/faq/", "tier": 1, "kind": "official" },
+      { "title": "PC Gamer solo and random-player explainer", "url": "https://www.pcgamer.com/games/adventure/can-you-play-big-walk-alone-or-with-randoms/", "tier": 2, "kind": "editorial" }
+    ],
+    "relatedPaths": ["/multiplayer/how-many-players/", "/multiplayer/", "/multiplayer/online-fix/"]
+  },
+  {
+    "path": "/multiplayer/split-screen/",
+    "keyword": "big walk split screen",
+    "title": "Does Big Walk Have Split-Screen or Local Co-op?",
+    "description": "Check the current evidence for Big Walk split-screen and couch co-op, and understand why each player should plan for an online connection.",
+    "section": "Multiplayer",
+    "pageType": "Local co-op answer",
+    "status": "Official listings describe online co-op but do not advertise split-screen or local cooperative play.",
+    "reviewedAt": "2026-08-13",
+    "evidenceStatus": "partial",
+    "answer": "Big Walk is presented by its publisher and stores as an online cooperative game, and the reviewed official listings do not advertise split-screen or couch co-op. Plan for each participant to join online on a supported system rather than sharing one screen.",
+    "facts": [
+      { "label": "Advertised co-op", "value": "Online" },
+      { "label": "Split-screen listing", "value": "Not shown" },
+      { "label": "Session size", "value": "2–12 online" }
+    ],
+    "sections": [
+      { "heading": "What do the official listings show?", "paragraphs": ["Steam labels Big Walk as Online Co-op and Cross-Platform Multiplayer. Nintendo lists the cooperative player count under online play. Neither reviewed page presents a split-screen mode."] },
+      { "heading": "How should a same-room group prepare?", "paragraphs": ["Use separate supported devices, accounts, game access and internet connections. You can still sit in the same room, but the game session itself should be planned as online play unless an official update explicitly adds local co-op."] }
+    ],
+    "faqs": [
+      { "question": "Can two players share one screen in Big Walk?", "answer": "No reviewed official source advertises that feature. The supported cooperative mode is described as online." },
+      { "question": "Why is this page marked partial?", "answer": "The official listings clearly advertise online play, but the reviewed FAQ does not contain a direct sentence saying that split-screen is impossible." }
+    ],
+    "sources": [
+      { "title": "Big Walk on Steam", "url": "https://store.steampowered.com/app/1478500/Big_Walk/", "tier": 1, "kind": "official" },
+      { "title": "Big Walk on Nintendo Switch 2", "url": "https://www.nintendo.com/pt-br/store/products/big-walk-switch-2/", "tier": 1, "kind": "official" }
+    ],
+    "relatedPaths": ["/multiplayer/", "/multiplayer/how-many-players/", "/platforms/"]
+  },
+  {
+    "path": "/guides/map/",
+    "keyword": "big walk map",
+    "title": "Big Walk Map and Compass: How to Unlock Them",
+    "description": "Learn when the Big Walk map room opens, where to collect the portable map and compass, and how coordinates work for the 4166/1899 puzzle.",
+    "section": "Guides",
+    "pageType": "Item and navigation guide",
+    "status": "Editorial walkthrough corroborated by community evidence; exact route language is not official terminology.",
+    "reviewedAt": "2026-08-13",
+    "evidenceStatus": "partial",
+    "answer": "Complete five puzzles and place their reward objects on the red tower roof. The map room then opens beside the starting hub, where your group can use the floor map and collect a portable map and compass. Community evidence uses these tools to navigate later puzzle routes.",
+    "facts": [
+      { "label": "Prerequisite", "value": "Five puzzle rewards" },
+      { "label": "Unlock", "value": "Red tower map room" },
+      { "label": "Portable tools", "value": "Map and compass" }
+    ],
+    "sections": [
+      { "heading": "How do you unlock the map room?", "paragraphs": ["Solve five available puzzles, carry their reward objects to the red tower, and place them on its roof. PC Gamer reports that the map room opens near the starting hub once this step is complete."] },
+      { "heading": "How do coordinates work?", "paragraphs": ["The portable map shows numbered grid lines. For 4166 and 1899, use 41 and 18 to choose the grid square; the final two digits indicate a finer position within that square. Community-tested route descriptions should be treated as field notes rather than official labels."] }
+    ],
+    "faqs": [
+      { "question": "Where is the Big Walk map?", "answer": "It becomes available in the map room beside the starting hub after five rewards are placed at the red tower." },
+      { "question": "Do you need the map for 4166 and 1899?", "answer": "The map is one option. PC Gamer also documents a GPS device near the green tower as an alternative." }
+    ],
+    "sources": [
+      { "title": "PC Gamer 4166 and 1899 walkthrough", "url": "https://www.pcgamer.com/games/puzzle/big-walk-number-puzzle-4166-1899/", "tier": 2, "kind": "editorial" },
+      { "title": "Community Big Walk guide hub", "url": "https://www.reddit.com/r/BigWalk/comments/1vf9oe3/big_walk_guides_unlockables_map_locations_items/", "tier": 3, "kind": "community" }
+    ],
+    "relatedPaths": ["/puzzles/4166-1899/", "/puzzles/", "/guides/backpack/"]
+  },
+  {
+    "path": "/puzzles/4166-1899/",
+    "keyword": "big walk 4166 1899",
+    "title": "Big Walk 4166 and 1899 Puzzle Solution",
+    "description": "Solve the Big Walk 4166/1899 number puzzle with progressive hints, the map or GPS coordinate route, and the final cooperative button step.",
+    "section": "Puzzles",
+    "pageType": "Puzzle solution",
+    "status": "Solution follows an established editorial walkthrough; puzzle labels are descriptive rather than official.",
+    "reviewedAt": "2026-08-13",
+    "evidenceStatus": "partial",
+    "answer": "4166 and 1899 are map coordinates. First unlock the map room by completing five puzzles and filling the red tower, or obtain the GPS near the green tower. Travel to the grid around longitude 41 and latitude 18, find the button behind a rock, and have one player hold it while another collects the reward.",
+    "facts": [
+      { "label": "Clue", "value": "4166 / 1899" },
+      { "label": "Meaning", "value": "Longitude / latitude" },
+      { "label": "Players needed", "value": "At least two" }
+    ],
+    "sections": [
+      { "heading": "Spoiler-light hints", "paragraphs": ["You cannot reliably finish this immediately. Complete five other puzzles first. Look for a tool that turns two four-digit numbers into a location, then search east and south of the starter hub."], "bullets": ["Hint 1: finish the red tower prerequisite", "Hint 2: use either the map or GPS", "Hint 3: the target button is camouflaged behind a rock"] },
+      { "heading": "Complete solution", "paragraphs": ["Open the portable map and follow longitude 41 and latitude 18 to their shared grid square. The 66 and 99 refine the point toward the lower-right portion of that square. One player must stay on the hidden button while a second returns to the numbered structure and takes the exposed reward, so carry walkie-talkies if your group has them."] }
+    ],
+    "faqs": [
+      { "question": "What do 4166 and 1899 mean in Big Walk?", "answer": "They are coordinates that identify the remote button controlling the reward case." },
+      { "question": "Can you solve 4166/1899 before unlocking the map?", "answer": "A GPS can also lead you there, but the established route expects later progression rather than an immediate early-game solve." }
+    ],
+    "sources": [
+      { "title": "PC Gamer 4166 and 1899 walkthrough", "url": "https://www.pcgamer.com/games/puzzle/big-walk-number-puzzle-4166-1899/", "tier": 2, "kind": "editorial" }
+    ],
+    "relatedPaths": ["/guides/map/", "/puzzles/", "/multiplayer/how-many-players/"]
+  },
+  {
+    "path": "/puzzles/train/",
+    "keyword": "big walk train",
+    "title": "Big Walk Train: Blue Tower Progression Guide",
+    "description": "Understand the Big Walk train's place in blue-tower progression, what to complete first and how to avoid relying on unverified route shortcuts.",
+    "section": "Puzzles",
+    "pageType": "Progression guide",
+    "status": "Community evidence: the train association is documented by launch-week guide writers but lacks an official walkthrough.",
+    "reviewedAt": "2026-08-13",
+    "evidenceStatus": "partial",
+    "answer": "The train is associated with blue-tower progression in current community-tested guides. Complete the introductory beach route, open wider island access, and work through nearby blue puzzle structures before treating the train as a standalone switch puzzle; exact community names may differ from what your group uses.",
+    "facts": [
+      { "label": "Area", "value": "Blue-tower route" },
+      { "label": "Prerequisite", "value": "Open-island progression" },
+      { "label": "Evidence", "value": "Community-tested" }
+    ],
+    "sections": [
+      { "heading": "What should you complete first?", "paragraphs": ["Finish the beach introduction and unlock access beyond the first route. Community evidence groups the train with blue-tower puzzles, so search the blue structures and track-side landmarks rather than carrying unrelated late-game pieces across the island."] },
+      { "heading": "Why is there no rigid step list?", "paragraphs": ["The available source is a community guide index, not an official or independently illustrated walkthrough. This page therefore gives the verified context and search area without inventing lever orders, item counts, or coordinates that the source does not show."] }
+    ],
+    "faqs": [
+      { "question": "Is the train a blue-tower puzzle?", "answer": "Current community evidence groups train access with the blue-tower progression route." },
+      { "question": "Why is this guide marked partial?", "answer": "No official walkthrough or sufficiently detailed second editorial source was available at review time." }
+    ],
+    "sources": [
+      { "title": "Community Big Walk guide hub", "url": "https://www.reddit.com/r/BigWalk/comments/1vf9oe3/big_walk_guides_unlockables_map_locations_items/", "tier": 3, "kind": "community" }
+    ],
+    "relatedPaths": ["/puzzles/", "/guides/map/", "/puzzles/purple-pieces/"]
+  },
+  {
+    "path": "/platforms/key/",
+    "keyword": "big walk key",
+    "title": "Big Walk Key: Safe Purchase and Activation Guide",
+    "description": "Understand Big Walk Steam-key search results, buy from an official store and avoid confusing redeemable keys with account-transfer listings.",
+    "section": "Platforms",
+    "pageType": "Purchase-safety guide",
+    "status": "This page covers purchase and activation search intent, not the physical keys found inside the game.",
+    "reviewedAt": "2026-08-13",
+    "evidenceStatus": "verified",
+    "answer": "The safest way to get Big Walk is through its official Steam, PlayStation, or Nintendo listing. If a third-party result says “key,” confirm that it is a redeemable code for your exact region and platform—not a transferred account—and compare the final terms with the official store before paying.",
+    "facts": [
+      { "label": "Safest seller", "value": "Official storefront" },
+      { "label": "Check", "value": "Platform and region" },
+      { "label": "Avoid confusion", "value": "Key versus account" }
+    ],
+    "sections": [
+      { "heading": "What should you verify before buying a key?", "paragraphs": ["Read the product type, activation platform, region restrictions, refund policy and seller identity. A listing that delivers login credentials is an account product, not a normal redeemable Steam key."], "bullets": ["Correct platform", "Correct account region", "Redeemable code rather than account credentials", "Clear refund and activation terms"] },
+      { "heading": "Does this explain in-game keys?", "paragraphs": ["No. Big Walk also contains physical puzzle keys, but current search results for the exact keyword are dominated by purchase pages. Keeping that separate preserves one clear intent per page."] }
+    ],
+    "faqs": [
+      { "question": "Where is the official Big Walk PC listing?", "answer": "The official PC and Mac listing is on Steam under app 1478500." },
+      { "question": "Is a Steam account listing the same as a Steam key?", "answer": "No. A key is redeemed on your own account; an account listing provides credentials to a different account and carries different risks and terms." }
+    ],
+    "sources": [
+      { "title": "Big Walk on Steam", "url": "https://store.steampowered.com/app/1478500/Big_Walk/", "tier": 1, "kind": "official" },
+      { "title": "Official Big Walk site", "url": "https://bigwalk.game/", "tier": 1, "kind": "official" }
+    ],
+    "relatedPaths": ["/platforms/steam/", "/platforms/price/", "/platforms/"]
+  },
+  {
+    "path": "/guides/backpack/",
+    "keyword": "big walk backpack",
+    "title": "Big Walk Backpack and Hip Bag Guide",
+    "description": "Learn what the Big Walk backpack is used for, how community guide writers locate storage gear and which location details remain unverified.",
+    "section": "Guides",
+    "pageType": "Item guide",
+    "status": "Community evidence: item-location guidance is community-tested and not an official location index.",
+    "reviewedAt": "2026-08-13",
+    "evidenceStatus": "partial",
+    "answer": "Backpacks and hip bags let a walker carry useful objects without holding everything by hand. Current community evidence documents multiple storage-gear locations, but there is no reviewed official location list, so use the linked map-based guide and re-check landmarks after patches.",
+    "facts": [
+      { "label": "Purpose", "value": "Carry useful objects" },
+      { "label": "Related tool", "value": "Hip bag" },
+      { "label": "Evidence", "value": "Community-tested locations" }
+    ],
+    "sections": [
+      { "heading": "Why should your group find storage gear?", "paragraphs": ["Big Walk asks players to transport tools and puzzle objects over long distances, and dropped objects can be lost down slopes or in vegetation. Assigning a backpack carrier reduces unnecessary return trips."] },
+      { "heading": "How should you use community locations?", "paragraphs": ["Open the linked community guide and compare its screenshot or landmark with your unlocked map. Community evidence can be useful, but the site does not repeat an exact location that it cannot independently verify from the source material."] }
+    ],
+    "faqs": [
+      { "question": "What does a backpack do in Big Walk?", "answer": "It gives your group a practical way to carry objects while keeping a player's hands available." },
+      { "question": "Is there one guaranteed backpack location?", "answer": "The reviewed community guide reports storage-gear locations, but Big Walk Base has not independently verified a single official spawn list." }
+    ],
+    "sources": [
+      { "title": "Community Big Walk guide hub", "url": "https://www.reddit.com/r/BigWalk/comments/1vf9oe3/big_walk_guides_unlockables_map_locations_items/", "tier": 3, "kind": "community" },
+      { "title": "PC Gamer on carrying and dropping items", "url": "https://www.pcgamer.com/games/puzzle/communication-is-the-biggest-puzzle-piece-in-chill-co-op-game-big-walk-so-dont-take-any-shortcuts-by-using-discord/", "tier": 2, "kind": "editorial" }
+    ],
+    "relatedPaths": ["/guides/map/", "/puzzles/", "/puzzles/purple-pieces/"]
+  },
+  {
+    "path": "/puzzles/purple-pieces/",
+    "keyword": "big walk purple",
+    "title": "Big Walk Purple Pieces: Late-Game Use",
+    "description": "See what current Big Walk community evidence says about purple puzzle rewards, the late-game placement area and the remaining uncertainty.",
+    "section": "Puzzles",
+    "pageType": "Late-game item guide",
+    "status": "Community evidence: launch-week reports conflict on counts and placement, so only the shared progression pattern is presented.",
+    "reviewedAt": "2026-08-13",
+    "evidenceStatus": "partial",
+    "answer": "Purple reward objects are tied to late-game progression beyond the purple route. Community-tested reports agree that they are carried to a later tower or structure after the main colored towers, but early reports conflict on exact totals and slots; keep the pieces and finish the main tower sequence before placing them.",
+    "facts": [
+      { "label": "Stage", "value": "Late game" },
+      { "label": "Action", "value": "Keep and carry them" },
+      { "label": "Evidence", "value": "Conflicting community reports" }
+    ],
+    "sections": [
+      { "heading": "What should you do with purple pieces?", "paragraphs": ["Do not discard them as decoration. Complete the main colored-tower progression and search the later central structures for their placement point. The consistent community evidence treats purple objects as progression items rather than optional collectibles."] },
+      { "heading": "Why are exact counts omitted?", "paragraphs": ["One community guide describes seven purple rewards plus unused red rewards for a 15-slot structure, while another launch-week report describes a six-piece placement. Because those accounts conflict, publishing one exact count as fact would be misleading."] }
+    ],
+    "faqs": [
+      { "question": "Should I save the purple objects?", "answer": "Yes. Community evidence consistently connects them to late-game progression." },
+      { "question": "How many purple pieces are required?", "answer": "Big Walk Base is not stating an exact number yet because reviewed launch-week community reports conflict." }
+    ],
+    "sources": [
+      { "title": "Community Big Walk guide hub", "url": "https://www.reddit.com/r/BigWalk/comments/1vf9oe3/big_walk_guides_unlockables_map_locations_items/", "tier": 3, "kind": "community" },
+      { "title": "Community purple-piece discussion", "url": "https://www.reddit.com/r/BigWalk/comments/1vfxq4r/where_do_the_purple_things_go/", "tier": 3, "kind": "community" }
+    ],
+    "relatedPaths": ["/puzzles/", "/puzzles/train/", "/guides/backpack/"]
+  },
+  {
+    "path": "/guides/trophies/",
+    "keyword": "big walk trophy guide",
+    "title": "Big Walk Trophy Guide and PS5 List",
+    "description": "Review the Big Walk PS5 trophy list, understand the 13-trophy structure and plan completion without inventing hidden requirements.",
+    "section": "Guides",
+    "pageType": "Achievement guide",
+    "status": "The list comes from an established trophy database, not an official publisher walkthrough.",
+    "reviewedAt": "2026-08-13",
+    "evidenceStatus": "partial",
+    "answer": "The reviewed PS5 list contains 13 trophies: 1 platinum, 10 gold, and 2 silver. Several names point to major exploration or progression milestones, but the source does not justify inventing exact routes for every hidden condition; complete the main walk, explore side systems, and use the live list for descriptions.",
+    "facts": [
+      { "label": "Total", "value": "13 trophies" },
+      { "label": "Platinum", "value": "1" },
+      { "label": "Gold / Silver", "value": "10 / 2" }
+    ],
+    "sections": [
+      { "heading": "What trophies are on the list?", "paragraphs": ["The published names include Big Trophy, Big Walk, Big View, Big Sit, Big Ride, Big Tunnel, Big Wall, Big Pack, Big Help, Big Climb, Big Makeover, Big Goodbye and Big Game."], "bullets": ["Prioritize group progression and the ending", "Interact with travel and customization systems", "Coordinate collectible and assistance tasks with the host"] },
+      { "heading": "How should you plan a completion run?", "paragraphs": ["Use the host's persistent save, keep a stable group for late-game steps, and revisit the trophy list before cleanup. Because the host owns the save, changing hosts can split progression across worlds."] }
+    ],
+    "faqs": [
+      { "question": "Does Big Walk have a platinum trophy?", "answer": "Yes. The reviewed PlayStation trophy list includes one platinum named Big Trophy." },
+      { "question": "How many Big Walk trophies are there on PS5?", "answer": "The reviewed list contains 13 total trophies: one platinum, ten gold, and two silver." }
+    ],
+    "sources": [
+      { "title": "Big Walk PlayStation trophy list", "url": "https://www.playstationtrophies.org/game/big-walk/trophies/", "tier": 2, "kind": "editorial" },
+      { "title": "Panic Games Big Walk FAQ", "url": "https://games.panic.com/bigwalk/faq/", "tier": 1, "kind": "official" }
+    ],
+    "relatedPaths": ["/puzzles/", "/puzzles/purple-pieces/", "/multiplayer/"]
+  },
+  {
+    "path": "/multiplayer/online-fix/",
+    "keyword": "big walk online fix",
+    "title": "Big Walk Online Fix: Join and Voice Checklist",
+    "description": "Troubleshoot Big Walk join-code, host, crossplay and proximity-voice problems with a safe checklist based on official session rules.",
+    "section": "Multiplayer",
+    "pageType": "Troubleshooting guide",
+    "status": "Official session rules are verified; device-specific fixes remain conditional on platform and patch.",
+    "reviewedAt": "2026-08-13",
+    "evidenceStatus": "partial",
+    "answer": "For a failed Big Walk session, confirm that the original host has started the correct save, share the newly generated join code, verify every player is online and updated, then test platform friends and crossplay again. For voice problems, first move close together—the distance effect is intentional—then check input device and volume settings.",
+    "facts": [
+      { "label": "Save owner", "value": "Host" },
+      { "label": "Join code", "value": "Regenerated per session" },
+      { "label": "Voice model", "value": "Proximity-based" }
+    ],
+    "sections": [
+      { "heading": "Why can friends not join?", "paragraphs": ["The host must be running the world because the save belongs to that host. A previous join code may no longer work: Panic says a new code is generated whenever the host starts a session."], "bullets": ["Confirm the correct host and save", "Generate and copy the current join code", "Update every platform build", "Retry through the platform friends list"] },
+      { "heading": "Why is voice quiet or missing?", "paragraphs": ["Big Walk intentionally fades voices over distance and filters them through walls and corridors. Test while standing close, confirm the selected microphone, raise the in-game voice setting, and use text chat while diagnosing. Editorial patch reporting says volume was adjusted without removing the distance-based design."] }
+    ],
+    "faqs": [
+      { "question": "Why did yesterday's join code stop working?", "answer": "The official FAQ says a new join code is generated every time the host starts a session." },
+      { "question": "Why can I only hear nearby players?", "answer": "That is an intentional proximity-voice feature. If nearby players are also inaudible, check the selected input device and current game version." }
+    ],
+    "sources": [
+      { "title": "Panic Games Big Walk FAQ", "url": "https://games.panic.com/bigwalk/faq/", "tier": 1, "kind": "official" },
+      { "title": "PC Gamer Big Walk voice patch report", "url": "https://www.pcgamer.com/games/puzzle/big-walk-patch-addresses-voice-volume-complaints-with-restraint-we-consider-it-an-important-part-of-the-games-design-that-you-can-only-hear-players-who-are-close-to-you/", "tier": 2, "kind": "editorial" }
+    ],
+    "relatedPaths": ["/multiplayer/", "/multiplayer/solo/", "/multiplayer/how-many-players/"]
+  }
+]
