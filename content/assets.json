@@ -1,4 +1,58 @@
 [
-  { "path": "/trail-map.svg", "alt": "Illustrated island trail map with puzzle markers and a winding route", "width": 640, "height": 480, "sourceUrl": "https://bigwalkbase.space/", "credit": "Original illustration by Big Walk Base" },
-  { "path": "/og.svg", "alt": "Big Walk Base source-backed field guide cover", "width": 1200, "height": 630, "sourceUrl": "https://bigwalkbase.space/", "credit": "Original artwork by Big Walk Base" }
+  {
+    "path": "/trail-map.svg",
+    "alt": "Illustrated island trail map with puzzle markers and a winding route",
+    "width": 640,
+    "height": 480,
+    "sourceUrl": "https://bigwalkbase.space/",
+    "credit": "Original illustration by Big Walk Base"
+  },
+  {
+    "path": "/og.svg",
+    "alt": "Big Walk Base source-backed field guide cover",
+    "width": 1200,
+    "height": 630,
+    "sourceUrl": "https://bigwalkbase.space/",
+    "credit": "Original artwork by Big Walk Base"
+  },
+  {
+    "path": "/images/official/big-walk-open-world.webp",
+    "alt": "Four Big Walk players exploring a grassy open landscape with binoculars",
+    "width": 1600,
+    "height": 900,
+    "sourceUrl": "https://bigwalk.panicfiles.com/BigWalk_Screenshot_Jun26_03.png",
+    "credit": "© 2026 House House in cooperation with Panic — official press kit"
+  },
+  {
+    "path": "/images/official/big-walk-walkie-talkies.webp",
+    "alt": "Three Big Walk players carrying colorful communication tools and walkie-talkies",
+    "width": 1600,
+    "height": 900,
+    "sourceUrl": "https://bigwalk.panicfiles.com/BigWalk_Screenshot_Jun26_01.png",
+    "credit": "© 2026 House House in cooperation with Panic — official press kit"
+  },
+  {
+    "path": "/images/official/big-walk-green-structure.webp",
+    "alt": "Big Walk players approaching a bright green puzzle structure in the forest",
+    "width": 1600,
+    "height": 900,
+    "sourceUrl": "https://bigwalk.panicfiles.com/BigWalk_Screenshot_Jun26_05.png",
+    "credit": "© 2026 House House in cooperation with Panic — official press kit"
+  },
+  {
+    "path": "/images/official/big-walk-station.webp",
+    "alt": "Big Walk players waiting at a red station beside a rail line at sunset",
+    "width": 1600,
+    "height": 900,
+    "sourceUrl": "https://bigwalk.panicfiles.com/BigWalk_Screenshot_Jun26_06.png",
+    "credit": "© 2026 House House in cooperation with Panic — official press kit"
+  },
+  {
+    "path": "/images/official/big-walk-coop-puzzle.webp",
+    "alt": "Big Walk players communicating through glass during an indoor cooperative puzzle",
+    "width": 1600,
+    "height": 900,
+    "sourceUrl": "https://bigwalk.panicfiles.com/BigWalk_Screenshot_Jun26_08.png",
+    "credit": "© 2026 House House in cooperation with Panic — official press kit"
+  }
 ]

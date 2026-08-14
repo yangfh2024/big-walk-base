@@ -27,6 +27,7 @@ export type EvidenceStatus = "verified" | "partial" | "pending";
 
 export type PageContent = {
   path: string;
+  heroImagePath?: string;
   keyword: string;
   title: string;
   description: string;

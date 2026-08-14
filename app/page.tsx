@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import { CreditedImage } from "@/components/credited-image";
 import { TopicCard } from "@/components/topic-card";
 import { getPage, pages } from "@/lib/content";
 import { siteConfig, siteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: siteConfig.defaultTitle,
+  title: { absolute: siteConfig.defaultTitle },
   description: siteConfig.defaultDescription,
   alternates: { canonical: "/" },
   openGraph: {
@@ -65,10 +65,7 @@ export default function Home() {
             </div>
           </div>
           <div className="hero-panel">
-            <figure className="trail-map-art">
-              <Image src="/trail-map.svg" width={640} height={480} priority alt="Illustrated island trail map with puzzle markers and a winding route" />
-              <figcaption>Original Big Walk Base field-map illustration</figcaption>
-            </figure>
+            <CreditedImage assetPath={siteConfig.hero.imagePath} priority className="hero-screenshot" />
             <aside className="launch-brief" aria-label={`${siteConfig.gameName} site brief`}>
               <p>Field notes</p>
               <dl>

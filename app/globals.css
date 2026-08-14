@@ -357,9 +357,12 @@ summary:focus-visible {
 }
 
 .hero-panel { position: relative; }
-.trail-map-art { margin: 0; transform: rotate(1.5deg); filter: drop-shadow(0 24px 30px rgba(37,55,43,.18)); }
-.trail-map-art img { display: block; width: 100%; height: auto; }
-.trail-map-art figcaption { margin-top: 9px; color: var(--dim); font: 600 10px/1.4 var(--font-geist-mono), monospace; text-align: right; text-transform: uppercase; letter-spacing: .08em; }
+.credited-image { margin: 0; }
+.credited-image img { display: block; width: 100%; height: auto; object-fit: cover; }
+.credited-image figcaption { margin-top: 9px; color: var(--dim); font: 600 10px/1.4 var(--font-geist-mono), monospace; text-align: right; text-transform: uppercase; letter-spacing: .05em; }
+.credited-image figcaption a { text-decoration: underline; text-underline-offset: 2px; }
+.hero-screenshot { transform: rotate(1.2deg); filter: drop-shadow(0 24px 30px rgba(37,55,43,.18)); }
+.hero-screenshot img { border: 9px solid #fbf7e8; border-radius: 20px; aspect-ratio: 16 / 9; }
 .hero-panel .launch-brief { width: min(88%, 410px); margin: -54px 0 0 auto; position: relative; transform: rotate(-1deg); }
 
 .launch-brief dl {
@@ -651,6 +654,8 @@ summary:focus-visible {
 .article-cover {
   margin-bottom: 64px;
 }
+
+.article-screenshot img { aspect-ratio: 16 / 9; border: 8px solid #fbf7e8; border-radius: var(--radius); box-shadow: 0 24px 60px rgba(37,55,43,.16); }
 
 .official-image-article {
   max-height: 620px;

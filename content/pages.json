@@ -31,6 +31,7 @@
   },
   {
     "path": "/puzzles/",
+    "heroImagePath": "/images/official/big-walk-coop-puzzle.webp",
     "keyword": "big walk puzzles",
     "title": "Big Walk Puzzles: Spoiler-Light Guide Hub",
     "description": "Choose a Big Walk puzzle guide by landmark or clue, beginning with spoiler-light hints before opening the complete solution and route details.",
@@ -61,6 +62,7 @@
   },
   {
     "path": "/multiplayer/",
+    "heroImagePath": "/images/official/big-walk-walkie-talkies.webp",
     "keyword": "big walk crossplay",
     "title": "Big Walk Crossplay and Multiplayer Guide",
     "description": "Learn how Big Walk crossplay, join codes, hosted saves, player-count choices, voice chat and the lack of public matchmaking work.",
@@ -359,6 +361,7 @@
   },
   {
     "path": "/guides/map/",
+    "heroImagePath": "/images/official/big-walk-green-structure.webp",
     "keyword": "big walk map",
     "title": "Big Walk Map and Compass: How to Unlock Them",
     "description": "Learn when the Big Walk map room opens, where to collect the portable map and compass, and how coordinates work for the 4166/1899 puzzle.",
@@ -418,6 +421,7 @@
   },
   {
     "path": "/puzzles/train/",
+    "heroImagePath": "/images/official/big-walk-station.webp",
     "keyword": "big walk train",
     "title": "Big Walk Train: Blue Tower Progression Guide",
     "description": "Understand the Big Walk train's place in blue-tower progression, what to complete first and how to avoid relying on unverified route shortcuts.",

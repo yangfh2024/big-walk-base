@@ -29,6 +29,7 @@
   ],
   "hero": {
     "title": "Find the next clue without losing the whole walk.",
+    "imagePath": "/images/official/big-walk-open-world.webp",
     "primaryActionLabel": "Browse puzzle guides",
     "primaryActionHref": "/puzzles/",
     "secondaryActionLabel": "Open the map guide",

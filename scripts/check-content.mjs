@@ -7,6 +7,10 @@ const pages = JSON.parse(
 const site = JSON.parse(
   await readFile(new URL("../content/site.json", import.meta.url), "utf8"),
 );
+const assets = JSON.parse(
+  await readFile(new URL("../content/assets.json", import.meta.url), "utf8"),
+);
+const assetPaths = new Set(assets.map((asset) => asset.path));
 
 const contentPages = pages.filter((page) => page.path !== "/");
 const paths = pages.map((page) => page.path);
@@ -26,6 +30,7 @@ assert.equal(new Set(keywords).size, keywords.length, "Every primary keyword mus
 assert.equal(new Set(titles).size, titles.length, "Every title must be unique");
 assert.equal(new Set(descriptions).size, descriptions.length, "Every meta description must be unique");
 assert.match(site.siteUrl, /^https:\/\/[a-z0-9.-]+$/i, `siteUrl has invalid value: ${site.siteUrl}`);
+assert.ok(assetPaths.has(site.hero.imagePath), `Homepage image does not exist: ${site.hero.imagePath}`);
 
 for (const navigationItem of site.navigation) {
   assert.ok(pathSet.has(navigationItem.href), `Navigation path does not exist: ${navigationItem.href}`);
@@ -36,6 +41,9 @@ for (const featuredPath of site.featuredPaths) {
 }
 
 for (const page of pages) {
+  if (page.heroImagePath) {
+    assert.ok(assetPaths.has(page.heroImagePath), `${page.path}: image does not exist ${page.heroImagePath}`);
+  }
   assert.match(page.path, page.path === "/" ? /^\/$/ : /^\/[a-z0-9-]+(?:\/[a-z0-9-]+)*\/$/, `${page.path}: invalid canonical path`);
   assert.ok(page.title.length >= 12, `${page.path}: title is too short`);
   assert.ok(page.description.length >= 70, `${page.path}: description is too short`);

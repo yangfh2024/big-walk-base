@@ -1,6 +1,7 @@
 import { getRelatedPages, type PageContent } from "@/lib/content";
 import { getSectionPath, siteConfig, siteName, siteUrl, updatedAt, updatedAtLabel } from "@/lib/site";
 import { TopicCard } from "./topic-card";
+import { CreditedImage } from "./credited-image";
 
 export function ArticlePage({ page }: { page: PageContent }) {
   const relatedPages = getRelatedPages(page);
@@ -69,6 +70,12 @@ export function ArticlePage({ page }: { page: PageContent }) {
             <p className="article-lede">{page.answer}</p>
             <div className="article-date">Reviewed {page.reviewedAt} · Site updated {updatedAtLabel}</div>
           </header>
+
+          {page.heroImagePath ? (
+            <div className="shell article-cover">
+              <CreditedImage assetPath={page.heroImagePath} priority className="article-screenshot" />
+            </div>
+          ) : null}
 
           <section className="fact-band" aria-label="Key facts">
             <div className="shell fact-grid">

@@ -24,6 +24,7 @@ type SiteConfig = {
   featuredPaths: string[];
   hero: {
     title: string;
+    imagePath: string;
     primaryActionLabel: string;
     primaryActionHref: string;
     secondaryActionLabel: string;
