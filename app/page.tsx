@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { CreditedImage } from "@/components/credited-image";
+import { OfficialGameplayVideo } from "@/components/official-gameplay-video";
 import { TopicCard } from "@/components/topic-card";
+import { getAsset } from "@/lib/assets";
 import { getPage, pages } from "@/lib/content";
 import { siteConfig, siteUrl } from "@/lib/site";
 
@@ -28,6 +30,9 @@ export default function Home() {
   );
   const featured = siteConfig.featuredPaths.map(requireConfiguredPage);
   const contentPageCount = pages.filter((page) => page.path !== "/").length;
+  const officialGameplayPoster = getAsset(
+    "/images/official/big-walk-walkie-talkies.webp",
+  );
 
   const videoGameJsonLd = {
     "@context": "https://schema.org",
@@ -86,6 +91,17 @@ export default function Home() {
           <div><strong>1</strong><span>primary intent per page</span></div>
         </div>
       </section>
+
+      <OfficialGameplayVideo
+        eyebrow="Official gameplay overview"
+        title="See what a Big Walk actually feels like"
+        description="Watch the official overview to see cooperative exploration, communication tools and puzzle solving in action."
+        videoId="G0ez7AP4-GM"
+        videoTitle="Big Walk official gameplay overview"
+        duration="3:50"
+        youtubeUrl="https://youtu.be/G0ez7AP4-GM"
+        poster={officialGameplayPoster}
+      />
 
       <section className="shell home-section">
         <div className="section-heading">

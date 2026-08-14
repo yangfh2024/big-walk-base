@@ -28,6 +28,7 @@ run(process.execPath, [
   "tests/content-contract.test.mjs",
   "tests/evidence-contract.test.mjs",
   "tests/generic-rendering.test.mjs",
+  "tests/home-video.test.mjs",
   "tests/trust-pages.test.mjs",
   "tests/vercel-deployment.test.mjs",
 ]);
