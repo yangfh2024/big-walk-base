@@ -23,6 +23,9 @@ export const metadata: Metadata = {
     template: `%s | ${siteName}`,
   },
   description: siteConfig.defaultDescription,
+  icons: {
+    icon: [{ url: "/favicon.svg", type: "image/svg+xml", sizes: "any" }],
+  },
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",

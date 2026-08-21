@@ -45,5 +45,9 @@ run(process.execPath, [npmCliPath, "run", "build:vercel"], {
 });
 run(process.execPath, [
   "--test",
+  "tests/favicon.test.mjs",
+]);
+run(process.execPath, [
+  "--test",
   "tests/vercel-build.test.mjs",
 ]);
